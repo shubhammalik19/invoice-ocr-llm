@@ -1,0 +1,11 @@
+{
+  "invoice_number": "69721323",
+  "invoice_date": "05-07-2019",
+  "seller_name": null,
+  "buyer_name": null,
+  "line_items": [],
+  "subtotal": 14562.0,
+  "tax_amount": 14562.0,
+  "total_amount": 14562.0,
+  "currency": "INR"
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "filesize_bytes": 254400,
+    "modified_time": "2025-05-09T00:03:32",
+    "processing_time": 4.610175132751465,
+    "source": "batch1-0001.jpg",
+    "source_hash": "47b4cbb47f71050ad3e357fdee0b15d2",
+    "structured_data": {
+      "client": {
+        "address": "",
+        "name": "Becker Ltd",
+        "tax_id": ""
+      },
+      "document_info": {
+        "confidence_score": 85.0,
+        "currency": "USD",
+        "date": "04/13/2013",
+        "document_type": "Transport Invoice",
+        "invoice_number": "51109338",
+        "processing_time": 0,
+        "source_file": "batch1-0001.jpg"
+      },
+      "items": [],
+      "metadata": {
+        "extraction_timestamp": "2025-09-10T19:01:15.842507",
+        "fields_extracted": 11,
+        "template_used": "simple_extraction"
+      },
+      "seller": {
+        "address": "",
+        "iban": "GB75MCRLO6841367619257",
+        "name": "Andrews, Kirby and Valdez",
+        "tax_id": "945-82-2137"
+      },
+      "totals": {
+        "final_amount": "6204.19",
+        "gross_total": null,
+        "net_total": null,
+        "vat_total": null
+      },
+      "validation": {
+        "completeness_score": 50.0,
+        "errors": [],
+        "is_valid": true,
+        "quality_score": 54.0,
+        "tax_compliance": {
+          "gst_compliant": false,
+          "gstin_valid": false,
+          "tds_compliant": false
+        },
+        "warnings": [
+          "Missing important field: seller_address",
+          "Missing important field: client_address",
+          "Missing important field: net_total",
+          "Missing important field: items",
+          "Missing important field: gst_amount",
+          "No GST information found",
+          "No valid GSTIN found"
+        ]
+      }
+    },
+    "success": true,
+    "template_name": null,
+    "text_sample": "Invoice no: 51109338 Date of issue: 04/13/2013 -- Seller: Client: Andrews, Kirby and Valdez Becker Ltd 58861 Gonzalez Prairic 8012 Stewart Summit Apt. 455 Lake Danicllefurt, IN 57228 North Douglas, AZ 95355 Tax Id: 945-82-2137 Tax Id: 942-80-0517 IBAN: GB75MCRLO6841367619257 -- ITEMS No. UM Net worth Gross Description Net price VAT [%] worth tm CLEARANCE! Fast Dell Desktop 3,00 each 09.00 627,00 10% 689,70 Computer PC CUAL CORE WINDOWS 10 4/8/1668 RAM HP T3520 Thin Cl.ent Computer 5,00 each 37,75 188,75 10% 207,63 AMD GX-212)C 1.2GHz 458 RAM TESTED !!READ BELOWI! gaming pc desktop computer 1,00 each 499.00 490,00 10% 440,00 12-Core 59116) Computer 3,00 each 464.89 1 394,67 10% 1534,14 Desktop PC Tower Affordable GAM-NG PC 858 AMD Vega RGB Custom Bulld Dell Optiplex 9020 5,00 each 221,99 1109,95 10% 1 2२0,95 MT 15-4570 3.20GHz Desktop Competer PC Dell Optipdex 990 MT Compecter 4,00 each 269.95 1075,80 10% 1 187,78 PC Quad Core 17 3.4GHz 16GB 2TB HO Wirekows 10 Pro Dell Core 2 Quo Desktop 5,00 each 168.00 840.00 10% 924.00 Compater | Windsws XP Pro | 408 | 50058 --7 SUMMARY VAT [%] Net worth VAT Gross worth 16% 5 640,17 564,02 6 204,19 Total $5 640,17 $ 364,02 $6 204,19",
+    "timestamp": "2025-09-10T19:01:15.842956",
+    "validation": {
+      "completeness_score": 50.0,
+      "errors": [],
+      "is_valid": true,
+      "quality_score": 54.0,
+      "tax_compliance": {
+        "gst_compliant": false,
+        "gstin_valid": false,
+        "tds_compliant": false
+      },
+      "warnings": [
+        "Missing important field: seller_address",
+        "Missing important field: client_address",
+        "Missing important field: net_total",
+        "Missing important field: items",
+        "Missing important field: gst_amount",
+        "No GST information found",
+        "No valid GSTIN found"
+      ]
+    }
+  },
+  {
+    "filesize_bytes": 220646,
+    "modified_time": "2025-05-09T00:03:32",
+    "processing_time": 3.747945547103882,
+    "source": "batch1-0002.jpg",
+    "source_hash": "9d8c8db5f5c972a8121abd59dec55fcd",
+    "structured_data": {
+      "client": {
+        "address": "",
+        "name": "Duncan PLC",
+        "tax_id": ""
+      },
+      "document_info": {
+        "confidence_score": 85.0,
+        "currency": "USD",
+        "date": "03/03/2012",
+        "document_type": "Transport Invoice",
+        "invoice_number": "12847181",
+        "processing_time": 0,
+        "source_file": "batch1-0002.jpg"
+      },
+      "items": [],
+      "metadata": {
+        "extraction_timestamp": "2025-09-10T19:01:19.591154",
+        "fields_extracted": 13,
+        "template_used": "simple_extraction"
+      },
+      "seller": {
+        "address": "",
+        "iban": "GB92PBPQ73499358975916",
+        "name": "Fitzpatrick and Sons",
+        "tax_id": "998-99-5253"
+      },
+      "totals": {
+        "final_amount": "6860.45",
+        "gross_total": null,
+        "net_total": null,
+        "vat_total": null
+      },
+      "validation": {
+        "completeness_score": 50.0,
+        "errors": [],
+        "is_valid": true,
+        "quality_score": 54.0,
+        "tax_compliance": {
+          "gst_compliant": false,
+          "gstin_valid": false,
+          "tds_compliant": false
+        },
+        "warnings": [
+          "Missing important field: seller_address",
+          "Missing important field: client_address",
+          "Missing important field: net_total",
+          "Missing important field: items",
+          "Missing important field: gst_amount",
+          "No GST information found",
+          "No valid GSTIN found"
+        ]
+      }
+    },
+    "success": true,
+    "template_name": null,
+    "text_sample": "Invoice no: 12847181 Date of issue: 03/03/2012 -- Seller: Client: Fitzpatrick and Sons Duncan PLC 00480 Cook Cove Unit 8799 Box 0703 Spencerport, UT 12036 DPO AP 81970 Tax Id: 998-99-5253 Tax Id: 911-82-7132 IBAN: GB92PBPQ73499358975916 -- ITEMS No. Description Qty UM Net price Networth VAT [%] Gross worth 1. HP Desktop Computer PC 0 4,09 each 139,95 559,80 10% 615,78 (6615 1659 28 HD २५6७3 SSD 22° LCD [] Windows 10 2. CUSTOM BU:LT AMO RYZEN 3,00 each 1 409,00 4 200,00 10% 4 620,00 THREADRIFFER GAMING COMPUTER , 32 53 RAM, 3. Fast Dell Optiplex Des tap PC 1,00 each 217,00 217,00 10% 238,70 Computer Qual Core 3.4Ghz 8058 1TB Win 10 Pro WIFI 4. Dell Optiplex 730 Computer 17 3,00 each 159.99 479,97 10% 527,97 @ 3.40 Ghz Quad Core 25058 4GB Working 5. Vintage Microsalutens Pentlum 2,00 each 330,00 780,00 10% 858,00 133mhz Desktop Tower PC Wundows 95 5.25 10779 >य SUMMARY VAT [%] Net worth VAT Gross worth 10% 6 236,77 623,68 6 869,45 Total $6 236,77 $ 623,68 $6 860,45",
+    "timestamp": "2025-09-10T19:01:19.591571",
+    "validation": {
+      "completeness_score": 50.0,
+      "errors": [],
+      "is_valid": true,
+      "quality_score": 54.0,
+      "tax_compliance": {
+        "gst_compliant": false,
+        "gstin_valid": false,
+        "tds_compliant": false
+      },
+      "warnings": [
+        "Missing important field: seller_address",
+        "Missing important field: client_address",
+        "Missing important field: net_total",
+        "Missing important field: items",
+        "Missing important field: gst_amount",
+        "No GST information found",
+        "No valid GSTIN found"
+      ]
+    }
+  },
+  {
+    "filesize_bytes": 192117,
+    "modified_time": "2025-05-09T00:03:32",
+    "processing_time": 3.3650944232940674,
+    "source": "batch1-0003.jpg",
+    "source_hash": "6a926f05cef65bca8223af9626328fb8",
+    "structured_data": {
+      "client": {
+        "address": "",
+        "name": "Rios, Onaill and Rowe",
+        "tax_id": ""
+      },
+      "document_info": {
+        "confidence_score": 85.0,
+        "currency": "USD",
+        "date": "04/09/2014",
+        "document_type": "Transport Invoice",
+        "invoice_number": "19471831",
+        "processing_time": 0,
+        "source_file": "batch1-0003.jpg"
+      },
+      "items": [],
+      "metadata": {
+        "extraction_timestamp": "2025-09-10T19:01:22.956824",
+        "fields_extracted": 11,
+        "template_used": "simple_extraction"
+      },
+      "seller": {
+        "address": "",
+        "iban": "GBOSYUTG50853913677557",
+        "name": "Palmer Ltd",
+        "tax_id": "924-71-1106"
+      },
+      "totals": {
+        "final_amount": "44745.59",
+        "gross_total": null,
+        "net_total": null,
+        "vat_total": null
+      },
+      "validation": {
+        "completeness_score": 50.0,
+        "errors": [],
+        "is_valid": true,
+        "quality_score": 54.0,
+        "tax_compliance": {
+          "gst_compliant": false,
+          "gstin_valid": false,
+          "tds_compliant": false
+        },
+        "warnings": [
+          "Missing important field: seller_address",
+          "Missing important field: client_address",
+          "Missing important field: net_total",
+          "Missing important field: items",
+          "Missing important field: gst_amount",
+          "No GST information found",
+          "No valid GSTIN found"
+        ]
+      }
+    },
+    "success": true,
+    "template_name": null,
+    "text_sample": "Invoice no: 19471831 Date of issue: 04/09/2014 -- Seller: Client: Palmer Ltd Rios, Onaill and Rowe 9790 Baucr Hills Apt. 146 3571 Tina Trafficway South Patriciaton, SD 32497 Buckleyland, LA 97688 Tax Id: 924-71-1106 Tax Id: 922-72-5979 IBAN: GBOSYUTG50853913677557 -- ITEMS No Description UM Net price Net worth VAT [%] Gross worth tm 15°215° White Decorative 3,00 each 645,77 1 937,31 10% 2३ 131,04 Catfee Table Top Lapas Lazull Marquctery Patk: Décor 5,00 each 1849,10 9 200,50 10% 10 120,55 4'x2' Martde Dining Tatie Top Furmture Decors 8444 Pietra Dura 8105 Inlay Art 60 Inches Marbie Cirrung Takde 5,00 each 5 908.00 29 540,00 10% 32 494,00 Top Hard Inlakd Garden 13076 with Gerrstores ---] SUMMARY VAT [%] Net worth VAT Gross worth 16% 40 677,81 4 067,78 44 745,59 Total $ 40 677,81 $ 4 067,78 $ 44 745,59",
+    "timestamp": "2025-09-10T19:01:22.957203",
+    "validation": {
+      "completeness_score": 50.0,
+      "errors": [],
+      "is_valid": true,
+      "quality_score": 54.0,
+      "tax_compliance": {
+        "gst_compliant": false,
+        "gstin_valid": false,
+        "tds_compliant": false
+      },
+      "warnings": [
+        "Missing important field: seller_address",
+        "Missing important field: client_address",
+        "Missing important field: net_total",
+        "Missing important field: items",
+        "Missing important field: gst_amount",
+        "No GST information found",
+        "No valid GSTIN found"
+      ]
+    }
+  },
+  {
+    "filesize_bytes": 221526,
+    "modified_time": "2025-05-09T00:03:32",
+    "processing_time": 3.618884563446045,
+    "source": "batch1-0004.jpg",
+    "source_hash": "1a16606ec9750d7f3bc743e29a6d6bb5",
+    "structured_data": {
+      "client": {
+        "address": "",
+        "name": "Castillo LLC",
+        "tax_id": ""
+      },
+      "document_info": {
+        "confidence_score": 85.0,
+        "currency": "USD",
+        "date": "04/01/2017",
+        "document_type": "Transport Invoice",
+        "invoice_number": "16273983",
+        "processing_time": 0,
+        "source_file": "batch1-0004.jpg"
+      },
+      "items": [],
+      "metadata": {
+        "extraction_timestamp": "2025-09-10T19:01:26.576243",
+        "fields_extracted": 11,
+        "template_used": "simple_extraction"
+      },
+      "seller": {
+        "address": "",
+        "iban": "GB96VVYUL52026848004193",
+        "name": "Reyes, Holloway and Lee",
+        "tax_id": "909-83-7738"
+      },
+      "totals": {
+        "final_amount": "819.06",
+        "gross_total": null,
+        "net_total": null,
+        "vat_total": null
+      },
+      "validation": {
+        "completeness_score": 50.0,
+        "errors": [],
+        "is_valid": true,
+        "quality_score": 54.0,
+        "tax_compliance": {
+          "gst_compliant": false,
+          "gstin_valid": false,
+          "tds_compliant": false
+        },
+        "warnings": [
+          "Missing important field: seller_address",
+          "Missing important field: client_address",
+          "Missing important field: net_total",
+          "Missing important field: items",
+          "Missing important field: gst_amount",
+          "No GST information found",
+          "No valid GSTIN found"
+        ]
+      }
+    },
+    "success": true,
+    "template_name": null,
+    "text_sample": "Invoice no: 16273983 Date of issue: 04/01/2017 -- Seller: Client: Reyes, Holloway and Lee Castillo LLC 38676 Johnson Burg Suite 666 70391 Kelsey Terrace West Rebeccamouth, SD 02588 Garcialand, VT 41740 Tax Id: 909-83-7738 Tax Id: 901-88-0463 IBAN: GB96VVYUL52026848004193 -- ITEMS No. Description UM Net price Net worth VAT [%] Gross worth tm Handmade Thick round wann 4,00 each 44.99 175,96 10% 197,96 crochet Ruy Carpet Mat 97% acrylk 3% me Fkeor Decor Rug White Moroccan Benl a, 0D each 245.60 430,00 10% 539,00 Quraln Tre‘lls Shag Area Rug Authentic Handmade Carpet Abstract Living Room Carpet 1,00 each 24.01 24,01 10% 26,41 Horre Decor Nord:c Style Bedside Area Rug Floor Mats Leopard Printed Rug Skin Mat 1,00 each 19.49 19,49 10% 21,44 Leather Faus Fur Animals Area Rugs Home Carpets 17८ Exqussite Durable Foot 2,00 each 15,57 31,14 10% 34,25 Cloth Christmas Carpet Xrras Cushlon for kitchen ---- SUMMARY VAT [%] Net worth VAT Gross worth 16% 744,60 74,46 819,06 Total $ 744,60 $ 74,46 $ 819,06",
+    "timestamp": "2025-09-10T19:01:26.576665",
+    "validation": {
+      "completeness_score": 50.0,
+      "errors": [],
+      "is_valid": true,
+      "quality_score": 54.0,
+      "tax_compliance": {
+        "gst_compliant": false,
+        "gstin_valid": false,
+        "tds_compliant": false
+      },
+      "warnings": [
+        "Missing important field: seller_address",
+        "Missing important field: client_address",
+        "Missing important field: net_total",
+        "Missing important field: items",
+        "Missing important field: gst_amount",
+        "No GST information found",
+        "No valid GSTIN found"
+      ]
+    }
+  }
+]

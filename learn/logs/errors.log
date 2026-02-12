@@ -1,0 +1,2 @@
+2025-09-10 20:25:06 | WARNING  | transport_batch_process | No supported files found in /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/learn/incoming
+2025-09-10 20:25:06 | ERROR    | main | Fatal error in main execution: cannot access local variable 'structured_results' where it is not associated with a value

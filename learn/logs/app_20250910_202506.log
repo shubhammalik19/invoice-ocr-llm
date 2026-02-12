@@ -1,0 +1,28 @@
+2025-09-10 20:25:06 | INFO     | setup | setup_logging | Logging configured - Level: INFO, Dir: logs
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | 🚚 Starting Transport Invoice Processing Pipeline
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | 🧠 Loading fuzzy extraction patterns...
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | Using simple extraction approach
+2025-09-10 20:25:06 | WARNING  | transport_batch_process | batch_process | No supported files found in /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/learn/incoming
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | 📊 TRANSPORT PROCESSING SUMMARY
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | total_files: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ocr_success: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ocr_failed: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | extraction_success: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | extraction_failed: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | no_template_match: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | low_confidence_extractions: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | high_confidence_extractions: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | valid_transport_data: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | invalid_transport_data: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | items_extracted: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | seller_data_extracted: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | client_data_extracted: 0
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ⏱️ Total processing time: 0.00s
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process | 📂 Output files:
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process |   📄 Raw JSON: out/transport_invoices.json
+2025-09-10 20:25:06 | INFO     | transport_batch_process | batch_process |   🚚 Transport API JSON: out/transport_api_data.json
+2025-09-10 20:25:06 | ERROR    | main | main | Fatal error in main execution: cannot access local variable 'structured_results' where it is not associated with a value

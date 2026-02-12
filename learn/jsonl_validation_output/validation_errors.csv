@@ -1,0 +1,5 @@
+source_file,is_valid,error_count,warning_count,errors,warnings
+batch1-0001.jpg,True,0,7,,Missing important field: seller_address; Missing important field: client_address; Missing important field: net_total; Missing important field: items; Missing important field: gst_amount; No GST information found; No valid GSTIN found
+batch1-0002.jpg,True,0,7,,Missing important field: seller_address; Missing important field: client_address; Missing important field: net_total; Missing important field: items; Missing important field: gst_amount; No GST information found; No valid GSTIN found
+batch1-0003.jpg,True,0,7,,Missing important field: seller_address; Missing important field: client_address; Missing important field: net_total; Missing important field: items; Missing important field: gst_amount; No GST information found; No valid GSTIN found
+batch1-0004.jpg,True,0,7,,Missing important field: seller_address; Missing important field: client_address; Missing important field: net_total; Missing important field: items; Missing important field: gst_amount; No GST information found; No valid GSTIN found

@@ -1,0 +1,52 @@
+# Invoice Processing Pipeline - Optimized Requirements
+# Updated for optimized OCR processor (no invoice2data/ocrmypdf dependencies)
+
+# Core Invoice Processing
+pandas
+pdfplumber
+PyYAML
+openpyxl
+
+# OCR Dependencies - Direct Tesseract with PyMuPDF
+pytesseract
+PyMuPDF
+Pillow
+opencv-python
+
+# PDF and Image Processing
+PyPDF2
+pdf2image
+
+# Data Analysis and Visualization
+matplotlib
+seaborn
+
+# System and Utilities
+pathlib2
+tqdm
+colorama
+requests
+
+# Fuzzy Matching for Enhanced Extraction
+rapidfuzz
+
+# LLM Integration for Invoice Field Extraction
+ollama
+
+# Optional: Advanced ML Features (uncomment if needed)
+# transformers
+# accelerate
+# torch
+
+# Development and Testing (optional)
+# pytest
+# jupyter
+# notebook
+
+# Notes:
+# - Removed invoice2data (replaced with fuzzy extraction logic)
+# - Removed ocrmypdf (replaced with optimized direct tesseract)
+# - Added opencv-python for image preprocessing
+# - PyMuPDF for PDF text extraction
+# - rapidfuzz for fuzzy field matching
+# - pytesseract for direct OCR processing

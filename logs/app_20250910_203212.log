@@ -1,0 +1,182 @@
+2025-09-10 20:32:12 | INFO     | setup | setup_logging | Logging configured - Level: INFO, Dir: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/logs
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | 🚚 Starting Transport Invoice Processing Pipeline
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | 🧠 Loading fuzzy extraction patterns...
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | Using simple extraction approach
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | 📁 Found 499 transport documents (0 PDFs, 499 images)
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:32:12 | INFO     | progress | log_progress | [1/499] Processing batch1-0001.jpg
+2025-09-10 20:32:12 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0001.txt
+2025-09-10 20:32:12 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:32:12 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:32:12 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:32:13 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:32:13 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:32:22 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:32:22 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 8.92s
+2025-09-10 20:32:22 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:32:22 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0001.jpg
+2025-09-10 20:32:22 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0001.jpg
+2025-09-10 20:32:22 | INFO     | success | log_success | SUCCESS: batch1-0001.jpg processed successfully | seller=Andrews, Kirby and Valdez Becker Ltd | client=Becker Ltd | items=0 items | confidence=0.00
+2025-09-10 20:32:22 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 10.15s
+2025-09-10 20:32:22 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:32:22 | INFO     | progress | log_progress | [2/499] Processing batch1-0002.jpg
+2025-09-10 20:32:22 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0002.txt
+2025-09-10 20:32:22 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:32:22 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:32:22 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:32:25 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:32:25 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:32:48 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:32:48 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 23.67s
+2025-09-10 20:32:48 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 8 fields
+2025-09-10 20:32:48 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 8 fields from batch1-0002.jpg
+2025-09-10 20:32:48 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0002.jpg
+2025-09-10 20:32:48 | INFO     | success | log_success | SUCCESS: batch1-0002.jpg processed successfully | seller=Fitzpatrick and Sons Duncan PLC | client=Duncan PLC | items=0 items | confidence=0.00
+2025-09-10 20:32:48 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 25.81s
+2025-09-10 20:32:48 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:32:48 | INFO     | progress | log_progress | [3/499] Processing batch1-0003.jpg
+2025-09-10 20:32:48 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0003.txt
+2025-09-10 20:32:48 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:32:48 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:32:48 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:32:49 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:32:49 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:33:10 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:33:10 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 20.95s
+2025-09-10 20:33:10 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:33:10 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0003.jpg
+2025-09-10 20:33:10 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0003.jpg
+2025-09-10 20:33:10 | INFO     | success | log_success | SUCCESS: batch1-0003.jpg processed successfully | seller=Palmer Ltd Rios, Onaill and Rowe | client=Buckleyland, LA | items=0 items | confidence=0.00
+2025-09-10 20:33:10 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 22.09s
+2025-09-10 20:33:10 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:33:10 | INFO     | progress | log_progress | [4/499] Processing batch1-0004.jpg
+2025-09-10 20:33:10 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0004.txt
+2025-09-10 20:33:10 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:33:10 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:33:10 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:33:11 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:33:11 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:33:34 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:33:34 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 22.04s
+2025-09-10 20:33:34 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:33:34 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0004.jpg
+2025-09-10 20:33:34 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0004.jpg
+2025-09-10 20:33:34 | INFO     | success | log_success | SUCCESS: batch1-0004.jpg processed successfully | seller=Reyes, Holloway and Lee Castillo LLC | client=Garcialand, VT | items=0 items | confidence=0.00
+2025-09-10 20:33:34 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 23.22s
+2025-09-10 20:33:34 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:33:34 | INFO     | progress | log_progress | [5/499] Processing batch1-0005.jpg
+2025-09-10 20:33:34 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0005.txt
+2025-09-10 20:33:34 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:33:34 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:33:34 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:33:38 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:33:38 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:34:00 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:34:00 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 21.96s
+2025-09-10 20:34:00 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 8 fields
+2025-09-10 20:34:00 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 8 fields from batch1-0005.jpg
+2025-09-10 20:34:00 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0005.jpg
+2025-09-10 20:34:00 | INFO     | success | log_success | SUCCESS: batch1-0005.jpg processed successfully | seller=Johnson-Martin Delcon, Davila and Allen | client=Becker Ltd | items=0 items | confidence=0.00
+2025-09-10 20:34:00 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 26.41s
+2025-09-10 20:34:00 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:34:00 | INFO     | progress | log_progress | [6/499] Processing batch1-0006.jpg
+2025-09-10 20:34:00 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0006.txt
+2025-09-10 20:34:00 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:34:00 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:34:00 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:34:02 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:34:02 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:34:26 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:34:26 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 23.73s
+2025-09-10 20:34:26 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:34:26 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0006.jpg
+2025-09-10 20:34:26 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0006.jpg
+2025-09-10 20:34:26 | INFO     | success | log_success | SUCCESS: batch1-0006.jpg processed successfully | seller=O'Brien Group Duncan-Davis | client=Duncan-Davis | items=0 items | confidence=0.00
+2025-09-10 20:34:26 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 25.80s
+2025-09-10 20:34:26 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:34:26 | INFO     | progress | log_progress | [7/499] Processing batch1-0007.jpg
+2025-09-10 20:34:26 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0007.txt
+2025-09-10 20:34:26 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:34:26 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:34:26 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:34:27 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:34:27 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:34:57 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:34:57 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 29.94s
+2025-09-10 20:34:57 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 7 fields
+2025-09-10 20:34:57 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 7 fields from batch1-0007.jpg
+2025-09-10 20:34:57 | WARNING  | transport_batch_process | batch_process | Invalid transport data for batch1-0007.jpg: ['Missing required field: final_amount']
+2025-09-10 20:34:57 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0007.jpg
+2025-09-10 20:34:57 | INFO     | success | log_success | SUCCESS: batch1-0007.jpg processed successfully | seller=Simpson and Summers Tapia LLC | client=Tapia LLC | items=0 items | confidence=0.00
+2025-09-10 20:34:57 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 31.12s
+2025-09-10 20:34:57 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:34:57 | INFO     | progress | log_progress | [8/499] Processing batch1-0008.jpg
+2025-09-10 20:34:57 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0008.txt
+2025-09-10 20:34:57 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:34:57 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:34:57 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:34:58 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:34:58 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:35:19 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:35:19 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 20.86s
+2025-09-10 20:35:19 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:35:19 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0008.jpg
+2025-09-10 20:35:19 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0008.jpg
+2025-09-10 20:35:19 | INFO     | success | log_success | SUCCESS: batch1-0008.jpg processed successfully | seller=Hall-Boyd Haas and Sons | client=Walterschester, LA | items=0 items | confidence=0.00
+2025-09-10 20:35:19 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 21.97s
+2025-09-10 20:35:19 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:35:19 | INFO     | progress | log_progress | [9/499] Processing batch1-0009.jpg
+2025-09-10 20:35:19 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0009.txt
+2025-09-10 20:35:19 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:35:19 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:35:19 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:35:20 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:35:20 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:35:37 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:35:37 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 16.90s
+2025-09-10 20:35:37 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 9 fields
+2025-09-10 20:35:37 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 9 fields from batch1-0009.jpg
+2025-09-10 20:35:37 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0009.jpg
+2025-09-10 20:35:37 | INFO     | success | log_success | SUCCESS: batch1-0009.jpg processed successfully | seller=Padilla-Miller Johnson Ltd | client=Lopez Locks | items=0 items | confidence=0.00
+2025-09-10 20:35:37 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 18.36s
+2025-09-10 20:35:37 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:35:37 | INFO     | progress | log_progress | [10/499] Processing batch1-0010.jpg
+2025-09-10 20:35:37 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0010.txt
+2025-09-10 20:35:37 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:35:37 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:35:37 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:35:38 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:35:38 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:35:56 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:35:56 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 17.20s
+2025-09-10 20:35:56 | ERROR    | invoice_processor.core.template_manager | _extract_with_llm | No JSON found in LLM response
+2025-09-10 20:35:56 | INFO     | invoice_processor.core.template_manager | extract_fields | Using fallback regex extraction
+2025-09-10 20:35:56 | INFO     | invoice_processor.core.template_manager | _extract_with_regex_fallback | Regex fallback extracted 6 fields
+2025-09-10 20:35:56 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 6 fields from batch1-0010.jpg
+2025-09-10 20:35:56 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0010.jpg
+2025-09-10 20:35:56 | INFO     | success | log_success | SUCCESS: batch1-0010.jpg processed successfully | seller=Michael, Farrell | client=Lee Collins, Barrett and Schroeder 95360 Washington Inlet 2314 Beard Via Port Sandraview, CT 01507 K | items=0 items | confidence=0.00
+2025-09-10 20:35:56 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 18.48s
+2025-09-10 20:35:56 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:35:56 | INFO     | progress | log_progress | [11/499] Processing batch1-0011.jpg
+2025-09-10 20:35:56 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0011.txt
+2025-09-10 20:35:56 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:35:56 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:35:56 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:35:57 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:35:57 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:36:14 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 20:36:14 | INFO     | invoice_processor.core.template_manager | _extract_with_llm | LLM processing took 16.96s
+2025-09-10 20:36:14 | INFO     | invoice_processor.core.template_manager | extract_fields | LLM extracted 8 fields
+2025-09-10 20:36:14 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 8 fields from batch1-0011.jpg
+2025-09-10 20:36:14 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0011.jpg
+2025-09-10 20:36:14 | INFO     | success | log_success | SUCCESS: batch1-0011.jpg processed successfully | seller=Torres and Sons Dennis, Levy and Bowen | client=Levy and Bowen | items=0 items | confidence=0.00
+2025-09-10 20:36:14 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 18.12s
+2025-09-10 20:36:14 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:36:14 | INFO     | progress | log_progress | [12/499] Processing batch1-0012.jpg
+2025-09-10 20:36:14 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0012.txt
+2025-09-10 20:36:14 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:36:14 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:36:14 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:36:15 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:36:15 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully

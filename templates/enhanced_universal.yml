@@ -1,0 +1,27 @@
+template_name: "US_Business_Invoice_Enhanced"
+issuer: "Enhanced US Business Invoice Template"
+keywords:
+  - "Invoice"
+  - "Date"
+  - "Seller"
+  - "Client"
+  - "IBAN"
+  - "SUMMARY"
+  - "VAT"
+
+fields:
+  # tolerant to "Invoice/Involce" and label variants
+  invoice_number: '(?:Invo[il]ce\s*(?:no|number|#)\s*[:\-]?\s*)([A-Za-z0-9\-\/]+)'
+  # dd/mm/yyyy, dd-mm-yyyy, yyyy-mm-dd, etc.
+  date: '(\d{1,2}[\/\-\.]\d{1,2}[\/\-\.]\d{2,4}|\d{4}[\/\-\.]\d{1,2}[\/\-\.]\d{1,2})'
+  seller_name: 'Seller:\s*([^\n\r]+)'
+  client_name: 'Client:\s*([^\n\r]+)'
+  # tolerate "Tax Id" vs "Tas Id"
+  seller_tax_id: '(?:Tax|Tas)\s*Id:\s*([0-9\-]+)'
+  seller_iban: 'IBAN:\s*([A-Z0-9]+)'
+  # SUMMARY 3-column style, then a simpler Total fallback
+  gross_total: '(?s)SUMMARY.*?Total\s*\$\s*[0-9\s,\.]+.*?\$\s*[0-9\s,\.]+.*?\$\s*([0-9\s,\.]+)'
+  amount: 'Total.*?\$\s*([0-9\s,\.]+)'
+
+options:
+  remove_whitespace: false

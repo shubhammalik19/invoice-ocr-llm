@@ -1,0 +1,104 @@
+INVOICE COMPARISON REPORT
+================================================================================
+Total Records: 4
+
+RECORD 1:
+================================================================================
+FILE: batch1-0001.jpg
+================================================================================
+
+ACTUAL (from structured JSON):
+----------------------------------------
+Invoice : 51109338
+Seller  : Andrews, Kirby and Valdez
+Buyer   : Becker Ltd
+Amount  : 6204.19
+
+FETCHED FROM OCR:
+----------------------------------------
+Invoice : 51109338
+Seller  : N/A
+Buyer   : Andrews, Kirby and Valdez Becker Ltd 58861 Gonzalez Prairic 8012 Stewart Summ...
+Amount  : 5
+
+RAW OCR TEXT:
+----------------------------------------
+Invoice no: 51109338 Date of issue: 04/13/2013 -- Seller: Client: Andrews, Kirby and Valdez Becker Ltd 58861 Gonzalez Prairic 8012 Stewart Summit Apt. 455 Lake Danicllefurt, IN 57228 North Douglas, AZ...
+
+================================================================================
+
+RECORD 2:
+================================================================================
+FILE: batch1-0002.jpg
+================================================================================
+
+ACTUAL (from structured JSON):
+----------------------------------------
+Invoice : 12847181
+Seller  : Fitzpatrick and Sons
+Buyer   : Duncan PLC
+Amount  : 6860.45
+
+FETCHED FROM OCR:
+----------------------------------------
+Invoice : 12847181
+Seller  : N/A
+Buyer   : Fitzpatrick and Sons Duncan PLC 00480 Cook Cove Unit 8799 Box 0703 Spencerpor...
+Amount  : 6
+
+RAW OCR TEXT:
+----------------------------------------
+Invoice no: 12847181 Date of issue: 03/03/2012 -- Seller: Client: Fitzpatrick and Sons Duncan PLC 00480 Cook Cove Unit 8799 Box 0703 Spencerport, UT 12036 DPO AP 81970 Tax Id: 998-99-5253 Tax Id: 911-...
+
+================================================================================
+
+RECORD 3:
+================================================================================
+FILE: batch1-0003.jpg
+================================================================================
+
+ACTUAL (from structured JSON):
+----------------------------------------
+Invoice : 19471831
+Seller  : Palmer Ltd
+Buyer   : Rios, Onaill and Rowe
+Amount  : 44745.59
+
+FETCHED FROM OCR:
+----------------------------------------
+Invoice : 19471831
+Seller  : N/A
+Buyer   : Palmer Ltd Rios, Onaill and Rowe 9790 Baucr Hills Apt. 146 3571 Tina Trafficw...
+Amount  : 40
+
+RAW OCR TEXT:
+----------------------------------------
+Invoice no: 19471831 Date of issue: 04/09/2014 -- Seller: Client: Palmer Ltd Rios, Onaill and Rowe 9790 Baucr Hills Apt. 146 3571 Tina Trafficway South Patriciaton, SD 32497 Buckleyland, LA 97688 Tax ...
+
+================================================================================
+
+RECORD 4:
+================================================================================
+FILE: batch1-0004.jpg
+================================================================================
+
+ACTUAL (from structured JSON):
+----------------------------------------
+Invoice : 16273983
+Seller  : Reyes, Holloway and Lee
+Buyer   : Castillo LLC
+Amount  : 819.06
+
+FETCHED FROM OCR:
+----------------------------------------
+Invoice : 16273983
+Seller  : N/A
+Buyer   : Reyes, Holloway and Lee Castillo LLC 38676 Johnson Burg Suite 666 70391 Kelse...
+Amount  : 744,60
+
+RAW OCR TEXT:
+----------------------------------------
+Invoice no: 16273983 Date of issue: 04/01/2017 -- Seller: Client: Reyes, Holloway and Lee Castillo LLC 38676 Johnson Burg Suite 666 70391 Kelsey Terrace West Rebeccamouth, SD 02588 Garcialand, VT 4174...
+
+================================================================================
+

@@ -1,0 +1,104 @@
+issuer: Enhanced Transport Invoice Template
+template_name: transport_invoice_comprehensive
+keywords:
+  - Invoice
+  - Date
+  - Total
+  - Seller
+  - Client
+  - ITEMS
+  - GST
+  - GSTIN
+fields:
+  # Basic Invoice Info
+  invoice_number: 'Invoice no:\s*(\d+)'
+  date: '(\d{2}/\d{2}/\d{4})'
+  
+  # Seller Information
+  seller_name: 'Seller:\s*([^\n\r]+?)(?:\s+\d|\s*Client:)'
+  seller_address: 'Seller:.*?\n\s*([^Tax\n]+?)(?:Tax Id:|GSTIN:|$)'
+  seller_tax_id: 'Seller:.*?Tax Id:\s*([0-9\-]+)'
+  seller_gstin: 'Seller:.*?GSTIN:\s*([0-9A-Z]{15})'
+  seller_iban: 'Seller:.*?IBAN:\s*([A-Z0-9]+)'
+  
+  # Client Information
+  client_name: 'Client:\s*([^\n\r]+?)(?:\s+\d|\s*Tax)'
+  client_address: 'Client:.*?\n\s*([^Tax\n]+?)(?:Tax Id:|GSTIN:|$)'
+  client_tax_id: 'Client:.*?Tax Id:\s*([0-9\-]+)'
+  client_gstin: 'Client:.*?GSTIN:\s*([0-9A-Z]{15})'
+  
+  # Item-Level Extraction (Multiple Items)
+  items:
+    parser: lines
+    start: 'ITEMS'
+    end: 'SUMMARY'
+    line_separator: '\n'
+    fields:
+      item_number: '^\s*(\d+)\.'
+      description: '^\s*\d+\.\s*([^0-9]+?)(?:\s+\d+[,\.])'
+      quantity: '(\d+[,\.]\d{2})\s+each'
+      unit_price: 'each\s+(\d+[,\.]\d{2})'
+      net_worth: 'each\s+\d+[,\.]\d{2}\s+(\d+[,\.]\d{2})'
+      vat_percent: '(\d+)%'
+      gst_percent: 'GST\s*(\d+[,\.]\d{1,2})%'
+      gross_worth: '(\d+[,\.]\d{2})(?:\s*$|\s+[A-Za-z])'
+  
+  # Tax Information - GST
+  cgst_rate: 'CGST.*?(\d+[,\.]\d{1,2})%'
+  cgst_amount: 'CGST.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  sgst_rate: 'SGST.*?(\d+[,\.]\d{1,2})%'
+  sgst_amount: 'SGST.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  igst_rate: 'IGST.*?(\d+[,\.]\d{1,2})%'
+  igst_amount: 'IGST.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  total_gst: 'Total GST.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  
+  # TDS Information
+  tds_rate: 'TDS.*?(\d+[,\.]\d{1,2})%'
+  tds_amount: 'TDS.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  tds_section: 'TDS.*?Section\s*(\d+[A-Z]*)'
+  
+  # Summary Totals
+  taxable_amount: 'Taxable.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  net_total: 'Net worth.*?(\d+[\s,]*\d+[,\.]\d{2})'
+  vat_total: 'VAT.*?(\d+[\s,]*\d+[,\.]\d{2})'
+  gross_total: 'Gross worth.*?(\d+[\s,]*\d+[,\.]\d{2})'
+  total_before_tax: 'Sub Total.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  total_after_tax: 'Total.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  
+  # Final Amount (from Total line)
+  amount: 'Total\s+\$\s+[\d\s,\.]+\s+\$\s+[\d\s,\.]+\s+\$\s+([\d\s,\.]+)'
+  
+  # Static Fields
+  currency:
+    parser: static
+    value: USD
+    
+  document_type:
+    parser: static
+    value: "Transport Invoice"
+
+options:
+  remove_whitespace: false
+  currency: USD
+  
+# Alternative patterns for Indian invoices
+alternative_patterns:
+  # Indian currency patterns
+  amount_inr: 'Total.*?₹\s*([\d,\s]+\.?\d*)'
+  taxable_amount_inr: 'Taxable.*?₹\s*([\d,\s]+\.?\d*)'
+  
+  # GST alternative patterns
+  gst_total_alt: 'GST.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  gst_number_alt: 'GSTIN.*?([0-9A-Z]{15})'
+  
+  # TDS alternative patterns
+  tds_alt: 'Tax Deducted.*?(\d+[,\s]*\d+[,\.]\d{2})'
+  
+  # Different invoice formats
+  seller_name_alt: 'From:\s*([^\n]+)'
+  client_name_alt: 'To:\s*([^\n]+)'
+  
+  # Date format alternatives
+  date_alt1: '(\d{4}-\d{2}-\d{2})'
+  date_alt2: '(\d{2}-\d{2}-\d{4})'
+  date_indian: '(\d{2}/\d{2}/\d{4})'

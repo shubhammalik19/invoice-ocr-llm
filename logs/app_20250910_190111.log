@@ -1,0 +1,67 @@
+2025-09-10 19:01:11 | INFO     | setup | setup_logging | Logging configured - Level: INFO, Dir: logs
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | 🚚 Starting Transport Invoice Processing Pipeline
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | 🧠 Loading fuzzy extraction patterns...
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | Using simple extraction approach
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | 📁 Found 499 transport documents (0 PDFs, 499 images)
+2025-09-10 19:01:11 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 19:01:11 | INFO     | progress | log_progress | [1/499] Processing batch1-0001.jpg
+2025-09-10 19:01:15 | INFO     | invoice_processor.core.template_manager | extract_fields | Extracted 11 fields from invoice
+2025-09-10 19:01:15 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 11 fields from batch1-0001.jpg
+2025-09-10 19:01:15 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0001.jpg
+2025-09-10 19:01:15 | INFO     | success | log_success | SUCCESS: batch1-0001.jpg processed successfully | seller=Andrews, Kirby and Valdez | client=Becker Ltd | items=0 items | confidence=0.00
+2025-09-10 19:01:15 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 4.61s
+2025-09-10 19:01:15 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 19:01:15 | INFO     | progress | log_progress | [2/499] Processing batch1-0002.jpg
+2025-09-10 19:01:19 | WARNING  | invoice_processor.core.template_manager | _extract_items_and_totals | Error calculating totals: could not convert string to float: '409.004200.00'
+2025-09-10 19:01:19 | INFO     | invoice_processor.core.template_manager | extract_fields | Extracted 13 fields from invoice
+2025-09-10 19:01:19 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 13 fields from batch1-0002.jpg
+2025-09-10 19:01:19 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0002.jpg
+2025-09-10 19:01:19 | INFO     | success | log_success | SUCCESS: batch1-0002.jpg processed successfully | seller=Fitzpatrick and Sons | client=Duncan PLC | items=0 items | confidence=0.00
+2025-09-10 19:01:19 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 3.75s
+2025-09-10 19:01:19 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 19:01:19 | INFO     | progress | log_progress | [3/499] Processing batch1-0003.jpg
+2025-09-10 19:01:22 | INFO     | invoice_processor.core.template_manager | extract_fields | Extracted 11 fields from invoice
+2025-09-10 19:01:22 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 11 fields from batch1-0003.jpg
+2025-09-10 19:01:22 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0003.jpg
+2025-09-10 19:01:22 | INFO     | success | log_success | SUCCESS: batch1-0003.jpg processed successfully | seller=Palmer Ltd | client=Rios, Onaill and Rowe | items=0 items | confidence=0.00
+2025-09-10 19:01:22 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 3.37s
+2025-09-10 19:01:22 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 19:01:22 | INFO     | progress | log_progress | [4/499] Processing batch1-0004.jpg
+2025-09-10 19:01:26 | INFO     | invoice_processor.core.template_manager | extract_fields | Extracted 11 fields from invoice
+2025-09-10 19:01:26 | INFO     | invoice_processor.core.extractor | extract_from_text | Extracted 11 fields from batch1-0004.jpg
+2025-09-10 19:01:26 | WARNING  | transport_batch_process | batch_process | ⚠️ Low confidence extraction (0.00) for batch1-0004.jpg
+2025-09-10 19:01:26 | INFO     | success | log_success | SUCCESS: batch1-0004.jpg processed successfully | seller=Reyes, Holloway and Lee | client=Castillo LLC | items=0 items | confidence=0.00
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ⏱️ File processed in 3.62s
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 19:01:26 | INFO     | progress | log_progress | [5/499] Processing batch1-0005.jpg
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 📊 TRANSPORT PROCESSING SUMMARY
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | total_files: 499
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ocr_success: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ocr_failed: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | extraction_success: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | extraction_failed: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | no_template_match: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | low_confidence_extractions: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | high_confidence_extractions: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | valid_transport_data: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | invalid_transport_data: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | items_extracted: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | seller_data_extracted: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | client_data_extracted: 4
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ⏱️ Total processing time: 15.66s
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 📈 Extraction success rate: 0.8%
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ✅ Data validation rate: 100.0%
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 🏢 Seller data extracted: 100.0%
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 👥 Client data extracted: 100.0%
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 📦 Total items extracted: 0
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 📂 Output files:
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process |   📄 Raw JSON: out/transport_invoices.json
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process |   🚚 Transport API JSON: out/transport_api_data.json
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process |   📊 Analysis CSV: out/transport_invoices.csv
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process |   📝 Logs: logs/
+2025-09-10 19:01:26 | INFO     | transport_batch_process | batch_process | 🏁 Transport processing complete!
+2025-09-10 19:01:26 | INFO     | main | main | 🛑 Processing interrupted by user

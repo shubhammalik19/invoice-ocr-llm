@@ -1,0 +1,11 @@
+{
+  "invoice_number": null,
+  "invoice_date": "05-07-2019",
+  "seller_name": null,
+  "buyer_name": "Murray-Eaton Cuevas, Reid and Hurst 773 Joseph Plains 98071 Daniel Heights Nicol",
+  "line_items": [],
+  "subtotal": 831.42,
+  "tax_amount": 8314.2,
+  "total_amount": 9145.62,
+  "currency": "INR"
+}

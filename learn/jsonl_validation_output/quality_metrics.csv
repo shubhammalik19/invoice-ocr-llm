@@ -1,0 +1,5 @@
+source_file,confidence_score,completeness_score,quality_score,fields_extracted,processing_time
+batch1-0001.jpg,85.0,50.0,54.0,0,4.610175132751465
+batch1-0002.jpg,85.0,50.0,54.0,0,3.747945547103882
+batch1-0003.jpg,85.0,50.0,54.0,0,3.3650944232940674
+batch1-0004.jpg,85.0,50.0,54.0,0,3.618884563446045

@@ -1,0 +1,39 @@
+2025-09-10 20:38:18 | INFO     | setup | setup_logging | Logging configured - Level: INFO, Dir: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/logs
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | 🚚 Starting Transport Invoice Processing Pipeline
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | 🧠 Loading fuzzy extraction patterns...
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | Using simple extraction approach
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | 📁 Found 499 transport documents (0 PDFs, 499 images)
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:38:18 | INFO     | progress | log_progress | [1/499] Processing batch1-0001.jpg
+2025-09-10 20:38:18 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0001.txt
+2025-09-10 20:38:18 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:38:18 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:38:18 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:38:20 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:38:20 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | 📊 TRANSPORT PROCESSING SUMMARY
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | total_files: 499
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ocr_success: 1
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ocr_failed: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | extraction_success: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | extraction_failed: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | no_template_match: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | low_confidence_extractions: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | high_confidence_extractions: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | valid_transport_data: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | invalid_transport_data: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | items_extracted: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | seller_data_extracted: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | client_data_extracted: 0
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ⏱️ Total processing time: 4.45s
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | 📈 Extraction success rate: 0.0%
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | 📂 Output files:
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process |   📄 Raw JSON: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/out/transport_invoices.json
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process |   🚚 Transport API JSON: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/out/transport_api_data.json
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process |   📝 Logs: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/logs/
+2025-09-10 20:38:22 | INFO     | transport_batch_process | batch_process | 🏁 Transport processing complete!
+2025-09-10 20:38:22 | INFO     | main | main | 🛑 Processing interrupted by user

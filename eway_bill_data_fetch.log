@@ -1,0 +1,98 @@
+2025-09-10 13:36:25,771 - INFO - Starting data fetch from 01/08/2025 to 30/08/2025
+2025-09-10 13:36:25,771 - INFO - API Configuration - GSTIN: 19AAYFD5034D1Z8, Action: GetEwayBillsForTransporter
+2025-09-10 13:36:25,771 - INFO - Fetching data for date: 01/08/2025
+2025-09-10 13:36:26,169 - INFO - No data available for date 01/08/2025 - API returned 'No Content'
+2025-09-10 13:36:26,169 - INFO - ○ No data recorded for 01/08/2025 (no_data): eway_bill_data/eway_bill_20250801.json
+2025-09-10 13:36:27,171 - INFO - Fetching data for date: 02/08/2025
+2025-09-10 13:36:27,603 - INFO - No data available for date 02/08/2025 - API returned 'No Content'
+2025-09-10 13:36:27,603 - INFO - ○ No data recorded for 02/08/2025 (no_data): eway_bill_data/eway_bill_20250802.json
+2025-09-10 13:36:28,604 - INFO - Fetching data for date: 03/08/2025
+2025-09-10 13:36:29,325 - INFO - No data available for date 03/08/2025 - API returned 'No Content'
+2025-09-10 13:36:29,325 - INFO - ○ No data recorded for 03/08/2025 (no_data): eway_bill_data/eway_bill_20250803.json
+2025-09-10 13:36:30,326 - INFO - Fetching data for date: 04/08/2025
+2025-09-10 13:36:30,777 - INFO - No data available for date 04/08/2025 - API returned 'No Content'
+2025-09-10 13:36:30,777 - INFO - ○ No data recorded for 04/08/2025 (no_data): eway_bill_data/eway_bill_20250804.json
+2025-09-10 13:36:31,778 - INFO - Fetching data for date: 05/08/2025
+2025-09-10 13:36:32,131 - INFO - No data available for date 05/08/2025 - API returned 'No Content'
+2025-09-10 13:36:32,132 - INFO - ○ No data recorded for 05/08/2025 (no_data): eway_bill_data/eway_bill_20250805.json
+2025-09-10 13:36:33,133 - INFO - Fetching data for date: 06/08/2025
+2025-09-10 13:36:33,645 - INFO - No data available for date 06/08/2025 - API returned 'No Content'
+2025-09-10 13:36:33,645 - INFO - ○ No data recorded for 06/08/2025 (no_data): eway_bill_data/eway_bill_20250806.json
+2025-09-10 13:36:34,646 - INFO - Fetching data for date: 07/08/2025
+2025-09-10 13:36:35,002 - INFO - No data available for date 07/08/2025 - API returned 'No Content'
+2025-09-10 13:36:35,003 - INFO - ○ No data recorded for 07/08/2025 (no_data): eway_bill_data/eway_bill_20250807.json
+2025-09-10 13:36:36,004 - INFO - Fetching data for date: 08/08/2025
+2025-09-10 13:36:36,512 - INFO - No data available for date 08/08/2025 - API returned 'No Content'
+2025-09-10 13:36:36,512 - INFO - ○ No data recorded for 08/08/2025 (no_data): eway_bill_data/eway_bill_20250808.json
+2025-09-10 13:36:37,513 - INFO - Fetching data for date: 09/08/2025
+2025-09-10 13:36:37,940 - INFO - No data available for date 09/08/2025 - API returned 'No Content'
+2025-09-10 13:36:37,940 - INFO - ○ No data recorded for 09/08/2025 (no_data): eway_bill_data/eway_bill_20250809.json
+2025-09-10 13:36:38,941 - INFO - Fetching data for date: 10/08/2025
+2025-09-10 13:36:39,317 - INFO - No data available for date 10/08/2025 - API returned 'No Content'
+2025-09-10 13:36:39,317 - INFO - ○ No data recorded for 10/08/2025 (no_data): eway_bill_data/eway_bill_20250810.json
+2025-09-10 13:36:40,318 - INFO - Fetching data for date: 11/08/2025
+2025-09-10 13:36:40,738 - INFO - No data available for date 11/08/2025 - API returned 'No Content'
+2025-09-10 13:36:40,739 - INFO - ○ No data recorded for 11/08/2025 (no_data): eway_bill_data/eway_bill_20250811.json
+2025-09-10 13:36:41,740 - INFO - Fetching data for date: 12/08/2025
+2025-09-10 13:36:42,246 - INFO - No data available for date 12/08/2025 - API returned 'No Content'
+2025-09-10 13:36:42,247 - INFO - ○ No data recorded for 12/08/2025 (no_data): eway_bill_data/eway_bill_20250812.json
+2025-09-10 13:36:43,248 - INFO - Fetching data for date: 13/08/2025
+2025-09-10 13:36:43,622 - INFO - No data available for date 13/08/2025 - API returned 'No Content'
+2025-09-10 13:36:43,622 - INFO - ○ No data recorded for 13/08/2025 (no_data): eway_bill_data/eway_bill_20250813.json
+2025-09-10 13:36:44,623 - INFO - Fetching data for date: 14/08/2025
+2025-09-10 13:36:45,049 - INFO - No data available for date 14/08/2025 - API returned 'No Content'
+2025-09-10 13:36:45,049 - INFO - ○ No data recorded for 14/08/2025 (no_data): eway_bill_data/eway_bill_20250814.json
+2025-09-10 13:36:46,050 - INFO - Fetching data for date: 15/08/2025
+2025-09-10 13:36:46,465 - INFO - No data available for date 15/08/2025 - API returned 'No Content'
+2025-09-10 13:36:46,465 - INFO - ○ No data recorded for 15/08/2025 (no_data): eway_bill_data/eway_bill_20250815.json
+2025-09-10 13:36:47,466 - INFO - Fetching data for date: 16/08/2025
+2025-09-10 13:36:47,878 - INFO - No data available for date 16/08/2025 - API returned 'No Content'
+2025-09-10 13:36:47,878 - INFO - ○ No data recorded for 16/08/2025 (no_data): eway_bill_data/eway_bill_20250816.json
+2025-09-10 13:36:48,879 - INFO - Fetching data for date: 17/08/2025
+2025-09-10 13:36:49,270 - INFO - No data available for date 17/08/2025 - API returned 'No Content'
+2025-09-10 13:36:49,270 - INFO - ○ No data recorded for 17/08/2025 (no_data): eway_bill_data/eway_bill_20250817.json
+2025-09-10 13:36:50,271 - INFO - Fetching data for date: 18/08/2025
+2025-09-10 13:36:50,746 - INFO - No data available for date 18/08/2025 - API returned 'No Content'
+2025-09-10 13:36:50,746 - INFO - ○ No data recorded for 18/08/2025 (no_data): eway_bill_data/eway_bill_20250818.json
+2025-09-10 13:36:51,747 - INFO - Fetching data for date: 19/08/2025
+2025-09-10 13:36:52,145 - INFO - No data available for date 19/08/2025 - API returned 'No Content'
+2025-09-10 13:36:52,145 - INFO - ○ No data recorded for 19/08/2025 (no_data): eway_bill_data/eway_bill_20250819.json
+2025-09-10 13:36:53,146 - INFO - Fetching data for date: 20/08/2025
+2025-09-10 13:36:53,613 - INFO - No data available for date 20/08/2025 - API returned 'No Content'
+2025-09-10 13:36:53,613 - INFO - ○ No data recorded for 20/08/2025 (no_data): eway_bill_data/eway_bill_20250820.json
+2025-09-10 13:36:54,614 - INFO - Fetching data for date: 21/08/2025
+2025-09-10 13:36:55,018 - INFO - No data available for date 21/08/2025 - API returned 'No Content'
+2025-09-10 13:36:55,018 - INFO - ○ No data recorded for 21/08/2025 (no_data): eway_bill_data/eway_bill_20250821.json
+2025-09-10 13:36:56,019 - INFO - Fetching data for date: 22/08/2025
+2025-09-10 13:36:56,480 - INFO - No data available for date 22/08/2025 - API returned 'No Content'
+2025-09-10 13:36:56,480 - INFO - ○ No data recorded for 22/08/2025 (no_data): eway_bill_data/eway_bill_20250822.json
+2025-09-10 13:36:57,481 - INFO - Fetching data for date: 23/08/2025
+2025-09-10 13:36:57,913 - INFO - No data available for date 23/08/2025 - API returned 'No Content'
+2025-09-10 13:36:57,914 - INFO - ○ No data recorded for 23/08/2025 (no_data): eway_bill_data/eway_bill_20250823.json
+2025-09-10 13:36:58,915 - INFO - Fetching data for date: 24/08/2025
+2025-09-10 13:36:59,296 - INFO - No data available for date 24/08/2025 - API returned 'No Content'
+2025-09-10 13:36:59,296 - INFO - ○ No data recorded for 24/08/2025 (no_data): eway_bill_data/eway_bill_20250824.json
+2025-09-10 13:37:00,297 - INFO - Fetching data for date: 25/08/2025
+2025-09-10 13:37:00,987 - INFO - No data available for date 25/08/2025 - API returned 'No Content'
+2025-09-10 13:37:00,988 - INFO - ○ No data recorded for 25/08/2025 (no_data): eway_bill_data/eway_bill_20250825.json
+2025-09-10 13:37:01,989 - INFO - Fetching data for date: 26/08/2025
+2025-09-10 13:37:02,382 - INFO - No data available for date 26/08/2025 - API returned 'No Content'
+2025-09-10 13:37:02,383 - INFO - ○ No data recorded for 26/08/2025 (no_data): eway_bill_data/eway_bill_20250826.json
+2025-09-10 13:37:03,384 - INFO - Fetching data for date: 27/08/2025
+2025-09-10 13:37:03,775 - INFO - No data available for date 27/08/2025 - API returned 'No Content'
+2025-09-10 13:37:03,776 - INFO - ○ No data recorded for 27/08/2025 (no_data): eway_bill_data/eway_bill_20250827.json
+2025-09-10 13:37:04,776 - INFO - Fetching data for date: 28/08/2025
+2025-09-10 13:37:05,286 - INFO - No data available for date 28/08/2025 - API returned 'No Content'
+2025-09-10 13:37:05,287 - INFO - ○ No data recorded for 28/08/2025 (no_data): eway_bill_data/eway_bill_20250828.json
+2025-09-10 13:37:06,288 - INFO - Fetching data for date: 29/08/2025
+2025-09-10 13:37:06,649 - INFO - No data available for date 29/08/2025 - API returned 'No Content'
+2025-09-10 13:37:06,650 - INFO - ○ No data recorded for 29/08/2025 (no_data): eway_bill_data/eway_bill_20250829.json
+2025-09-10 13:37:07,651 - INFO - Fetching data for date: 30/08/2025
+2025-09-10 13:37:08,154 - INFO - No data available for date 30/08/2025 - API returned 'No Content'
+2025-09-10 13:37:08,154 - INFO - ○ No data recorded for 30/08/2025 (no_data): eway_bill_data/eway_bill_20250830.json
+2025-09-10 13:37:09,155 - INFO - Consolidated data saved to: eway_bill_data/consolidated_eway_bill_data.json
+2025-09-10 13:37:09,156 - INFO - Summary: 0 with data, 30 with no data, 0 failed out of 30 total
+2025-09-10 13:37:09,156 - INFO - Data success rate: 0.0%, No data rate: 100.0%
+2025-09-10 13:37:09,156 - INFO - Summary saved to: eway_bill_data/fetch_summary.json
+2025-09-10 13:37:09,156 - INFO - Responses with no data saved to: eway_bill_data/responses_no_data.json
+2025-09-10 13:37:09,156 - INFO - Data fetch completed successfully!

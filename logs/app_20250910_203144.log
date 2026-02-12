@@ -1,0 +1,14 @@
+2025-09-10 20:31:44 | INFO     | setup | setup_logging | Logging configured - Level: INFO, Dir: /home/shubham/laravel/invoicecat/invoice_ocrpdf_tesracet/logs
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | 🚚 Starting Transport Invoice Processing Pipeline
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | ============================================================
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | 🧠 Loading fuzzy extraction patterns...
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | Using simple extraction approach
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | 📁 Found 499 transport documents (0 PDFs, 499 images)
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | --------------------------------------------------
+2025-09-10 20:31:44 | INFO     | progress | log_progress | [1/499] Processing batch1-0001.jpg
+2025-09-10 20:31:44 | INFO     | transport_batch_process | batch_process | 📄 Using existing OCR text: batch1-0001.txt
+2025-09-10 20:31:44 | INFO     | httpx | _send_single_request | HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-10 20:31:44 | WARNING  | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b not found. Available models: ['', '', '', '', '', '', '', '', '']
+2025-09-10 20:31:44 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Attempting to pull model llama3.2:3b...
+2025-09-10 20:31:47 | INFO     | httpx | _send_single_request | HTTP Request: POST http://localhost:11434/api/pull "HTTP/1.1 200 OK"
+2025-09-10 20:31:47 | INFO     | invoice_processor.core.template_manager | _test_ollama_connection | Model llama3.2:3b pulled successfully

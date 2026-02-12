@@ -1,0 +1,5 @@
+source_file,seller_name_present,seller_address_present,seller_tax_id_present,client_name_present,client_address_present,client_tax_id_present,final_amount_present,has_items,items_count
+batch1-0001.jpg,True,False,True,True,False,False,True,False,0
+batch1-0002.jpg,True,False,True,True,False,False,True,False,0
+batch1-0003.jpg,True,False,True,True,False,False,True,False,0
+batch1-0004.jpg,True,False,True,True,False,False,True,False,0

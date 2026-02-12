@@ -1,0 +1,29 @@
+You are an information extraction assistant for invoices.
+Given region-wise text that approximates page layout, extract the fields in the JSON schema below.
+
+JSON Schema (return EXACTLY this structure; use null if a field is missing):
+{
+  "invoice_number": null,
+  "invoice_date": null,
+  "seller_name": null,
+  "buyer_name": null,
+  "line_items": [],
+  "subtotal": null,
+  "tax_amount": null,
+  "total_amount": null,
+  "currency": "INR"
+}
+
+Rules:
+- Return ONLY valid JSON. No commentary.
+- Normalize dates to DD-MM-YYYY if possible.
+- currency should be 'INR' unless specified otherwise.
+- line_items is a list of objects with: description, qty, rate, amount.
+- Do not hallucinate values.
+
+REGION TEXT:
+# Document Regions (layout order)
+[header]: Invoice 69721323 no: of issue: 05/07/2019 Date Seller: Client: Murray-Eaton Cuevas, Reid and Hurst 773 Joseph Plains 98071 Daniel Heights Nicoleville, 46136 Careyside, MS 59400 West AZ Id: 936-71-8228 Id: 949-88-4885 Tax Tax GB22XZGA27411153163644 IBAN: ITEMS worth Gross UM Net Net VAT
+[upper_mid]: No. Description Qty price [%] worth tks Tie Dyeing Fluffy Anti-Skid 4,00 each 25,48 101,92 10% ibe Rugs Dining Carpet Area Rug Room Floor Bedroom Mat Galaxy Butterfly 2,00 each 13,69 27,38 10% 30,12 2. Area Rugs Children Bedroom Non-Slip Floor Doormat Mat
+[lower_mid]: Carpet o Colorful Marble Printed Living 2,00 each 12,49 24,98 10% 27,48 and Bedroom Room Area Rugs Carpet CNK2413 Red Traditional Oriental 4,00 each 39,98 159,92 10% 175,91 4. Medallion 8x10 Area Rug Carpet 2x3 Mat 5x7 Rugs YILONG 2.5'x4' Small Hand each 2 8 10% 8
+[footer]: 4,00 000,00 000,00 800,00 De Knotted Silk Carpets Antistatic Floor 844B Area Rug SUMMARY [%] worth Gross worth VAT Net VAT 10% 8 314,20 831,42 9 145,62 Total $ 8 314,20 $ 831,42 $9 145,62

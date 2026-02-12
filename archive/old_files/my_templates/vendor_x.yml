@@ -1,0 +1,12 @@
+issuer: Vendor X Pvt Ltd
+keywords:
+  - Vendor X Pvt Ltd      # words that must appear to pick this template
+fields:
+  invoice_number: (?i)invoice\s*(no|#)\s*[:\-]?\s*([A-Z0-9\-\/]+)
+  date: (?i)date\s*[:\-]?\s*([0-9]{2}/[0-9]{2}/[0-9]{4})
+  amount: (?i)(total|amount\s*due)\s*[:\-]?\s*₹?\s*([0-9,]+(?:\.[0-9]{2})?)
+  partner_name: (Vendor X Pvt Ltd)
+options:
+  currency: INR
+  date_formats:
+    - "%d/%m/%Y"

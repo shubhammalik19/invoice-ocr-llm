@@ -1,0 +1,5 @@
+source_file,gst_compliant,tds_compliant,gstin_valid,is_valid,error_count,warning_count
+batch1-0001.jpg,False,False,False,True,0,7
+batch1-0002.jpg,False,False,False,True,0,7
+batch1-0003.jpg,False,False,False,True,0,7
+batch1-0004.jpg,False,False,False,True,0,7

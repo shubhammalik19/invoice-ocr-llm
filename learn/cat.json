@@ -1,0 +1,85 @@
+{
+    "source": "batch1-0160.jpg",
+    "source_hash": "a81741502fbea96373011e413a747a3a",
+    "filesize_bytes": 211796,
+    "modified_time": "2025-05-09T00:03:34",
+    "structured_data": {
+        "document_info": {
+            "invoice_number": "60991397",
+            "date": "02/25/2021",
+            "document_type": "Transport Invoice",
+            "currency": "USD",
+            "source_file": "batch1-0160.jpg",
+            "processing_time": 0,
+            "confidence_score": 85.0
+        },
+        "seller": {
+            "name": "Client: Blatr LLC Gomez, Hall and Boyd 9845 Cook Roads 1325 Robert Junctlon West Williamville, GA 05",
+            "address": "",
+            "tax_id": "914-95-7815",
+            "iban": "GBO4RGG"
+        },
+        "client": {
+            "name": "Blatr LLC Gomez, Hall and Boyd 9845 Cook Roads 1325 Robert Junctlon West Williamville, GA 05056 Port",
+            "address": "",
+            "tax_id": ""
+        },
+        "items": [],
+        "totals": {
+            "net_total": null,
+            "vat_total": null,
+            "gross_total": null,
+            "final_amount": "25568"
+        },
+        "metadata": {
+            "template_used": "simple_extraction",
+            "extraction_timestamp": "2025-09-10T16:26:01.846907",
+            "fields_extracted": 8
+        },
+        "validation": {
+            "is_valid": true,
+            "errors": [],
+            "warnings": [
+                "Missing important field: seller_address",
+                "Missing important field: client_address",
+                "Missing important field: net_total",
+                "Missing important field: items",
+                "Missing important field: gst_amount",
+                "No GST information found",
+                "No valid GSTIN found"
+            ],
+            "completeness_score": 50.0,
+            "quality_score": 54.0,
+            "tax_compliance": {
+                "gst_compliant": false,
+                "tds_compliant": false,
+                "gstin_valid": false
+            }
+        }
+    },
+    "validation": {
+        "is_valid": true,
+        "errors": [],
+        "warnings": [
+            "Missing important field: seller_address",
+            "Missing important field: client_address",
+            "Missing important field: net_total",
+            "Missing important field: items",
+            "Missing important field: gst_amount",
+            "No GST information found",
+            "No valid GSTIN found"
+        ],
+        "completeness_score": 50.0,
+        "quality_score": 54.0,
+        "tax_compliance": {
+            "gst_compliant": false,
+            "tds_compliant": false,
+            "gstin_valid": false
+        }
+    },
+    "template_name": null,
+    "text_sample": "Invoice no: 60991397 Date of issue: 02/25/2021 -- Seller: Client: Blatr LLC Gomez, Hall and Boyd 9845 Cook Roads 1325 Robert Junctlon West Williamville, GA 05056 Port Erlk-a, ID 22552 Tax Id: 914-95-7815 Tax Id: 918-72-7408 IBAN: GBO4RGG)85647081589357 ---- ITEMS No. Description Qty UM Net price Net worth VAT [%] Gross worth 1. Leed's Wine Companton Bottle 2,60 each 7,50 15.00 10% 16,50 Cork screw Opener Gift Rox Set with Fol Cutter 2. Outdoor Wine Glass Beer Holder 4,00 each 11,44 45,76 10% 50,34 To Armrest With Attachments Red Wine Base _youq 3. Wine Rack Holder Iron Art 4,60 each 18,75 75.00 10% 82.50 Hanging Racks Glass Cup Stemware Sheif Mounted 2 Color 4, Anthropologie Gold Elegant 4.00 each 19,98 73,92 10% 87,91 Swan Deccratlve Metal Buttle Stopper Wine Saver ----1 SUMMARY VAT [%] Net worth VAT Gross worth 10% 255,63 25,57 281,25 Total $ 255,68 $ 25,57 $ 281,25",
+    "success": true,
+    "processing_time": 4.298379421234131,
+    "timestamp": "2025-09-10T16:26:01.847340"
+}
